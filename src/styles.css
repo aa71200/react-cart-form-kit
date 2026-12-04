@@ -1,0 +1,36 @@
+.rcfk-cart-wrap {
+  position: relative;
+  min-width: 0;
+}
+
+.rcfk-drawer {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: min(380px, 100vw);
+  max-width: 100%;
+  background: #ffffff;
+  color: #111827;
+  z-index: 1000;
+  overflow-y: auto;
+  padding: 20px;
+  box-shadow: -8px 0 24px rgba(0, 0, 0, 0.14);
+}
+
+.rcfk-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+.rcfk-grid > * {
+  min-width: 0;
+}
+
+.rcfk-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 100%;
+}
