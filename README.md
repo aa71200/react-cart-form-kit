@@ -18,7 +18,7 @@ Mobile cart drawer at `375px` viewport width without horizontal overflow:
 
 ## Problems addressed
 
-- **Corrupt persisted carts**: `parsePersistedCart` validates stored JSON line-by-line so stale schema entries fall back cleanly instead of throwing during mount.
+- **Corrupt persisted carts**: `parsePersistedCart` validates stored JSON line-by-line so stale schema entries fall back instead of throwing during mount.
 - **Minor-unit totals and coupons**: `computeCartTotals` calculates subtotal, percentage/fixed coupon rules, and minimum thresholds in integer cents.
 - **Accessible drawer state**: `CartDrawer` uses real `<button>` triggers with `aria-expanded`, dialog focus management, and `Escape` focus restoration.
 - **Double submits and stale responses**: `useAsyncSubmit` locks concurrent submissions, cancels superseded requests via `AbortController`, and preserves form inputs on server errors.
